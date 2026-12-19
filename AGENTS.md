@@ -10,6 +10,9 @@ Skills follow the [Agent Skills](https://agentskills.io/specification) format. E
 
 Skills live in `.agents/skills/`. When a task matches a skill description, read that skill's `SKILL.md` and follow it.
 
+When you use a skill, say so in your reply and name the skill. This is requested explicitly because agents do not always announce skill use by default.
+
 Current skills:
 
-- `anki-text-import`: write plain-text files that Anki can import
+- `anki-text-import`: write plain-text files that Anki can import for the `Arabic word - Arabic audio - English word` note type
+- `anki-month-dates`: create an Anki import file of Arabic and English dates for every day of a given month and year
