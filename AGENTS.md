@@ -16,3 +16,4 @@ Current skills:
 
 - `anki-text-import`: write plain-text files that Anki can import for the `Arabic word - Arabic audio - English word` note type
 - `anki-month-dates`: create an Anki import file of Arabic and English dates for every day of a given month and year
+- `anki-noun-counts`: create an Anki import file of Arabic singular, dual, and plural noun phrases from English counted-noun lines
