@@ -18,18 +18,18 @@ Use these forms exactly. Arabic text is fully vocalised, without case endings. A
 
 | English | Arabic |
 | --- | --- |
-| January | يَنَايِر |
-| February | فِبْرَايِر |
-| March | مَارِس |
-| April | أَبْرِيل |
-| May | مَايُو |
-| June | يُونْيُو |
-| July | يُولْيُو |
-| August | أُغُسْطُس |
-| September | سِبْتَمْبِر |
-| October | أُكْتُوبِر |
-| November | نُوفَمْبِر |
-| December | دِيسَمْبِر |
+| January | كَانُون الثَّانِي |
+| February | شُبَاط |
+| March | آذَار |
+| April | نِيسَان |
+| May | أَيَّار |
+| June | حَزِيرَان |
+| July | تَمُّوز |
+| August | آب |
+| September | أَيْلُول |
+| October | تِشْرِين الأَوَّل |
+| November | تِشْرِين الثَّانِي |
+| December | كَانُون الأَوَّل |
 
 ## Numerals
 
@@ -53,7 +53,7 @@ Use these forms exactly. Arabic text is fully vocalised, without case endings. A
 
 Example for 4 November 2026:
 
-- Arabic: `الأَرْبِعَاء ٤ نُوفَمْبِر`
+- Arabic: `الأَرْبِعَاء ٤ تِشْرِين الثَّانِي`
 - English: `Wednesday, 4th November`
 
 ## English ordinals

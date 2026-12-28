@@ -28,10 +28,10 @@ Omit the year from both languages.
 
 Example for 4 November 2026:
 
-- Arabic: `الأَرْبِعَاء ٤ نُوفَمْبِر`
+- Arabic: `الأَرْبِعَاء ٤ تِشْرِين الثَّانِي`
 - English: `Wednesday, 4th November`
 
-Use loan month names such as `نُوفَمْبِر`, Eastern Arabic numerals, and the exact weekday and month spellings in [references/FORMS.md](references/FORMS.md). Compute the weekday from the Gregorian calendar for that month and year, including leap days.
+Use Levantine month names such as `تِشْرِين الثَّانِي`, Eastern Arabic numerals, and the exact weekday and month spellings in [references/FORMS.md](references/FORMS.md). Compute the weekday from the Gregorian calendar for that month and year, including leap days.
 
 ## Workflow
 
