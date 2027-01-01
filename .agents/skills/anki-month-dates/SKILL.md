@@ -18,7 +18,7 @@ Write a UTF-8 `.txt` file with one note per day of that month. Default path: `an
 Each note uses:
 
 - `Arabic text`: fully vocalised Arabic date, without case endings
-- `English text`: British date, with weekday, ordinal day, and month
+- `English text`: British date, with weekday, ordinal day, and month, followed by `(Levantine)`
 - `Arabic audio` and `Notes`: empty
 - tag: `Dates`
 
@@ -29,7 +29,7 @@ Omit the year from both languages.
 Example for 4 November 2026:
 
 - Arabic: `الأَرْبِعَاء ٤ تِشْرِين الثَّانِي`
-- English: `Wednesday, 4th November`
+- English: `Wednesday, 4th November (Levantine)`
 
 Use Levantine month names such as `تِشْرِين الثَّانِي`, Eastern Arabic numerals, and the exact weekday and month spellings in [references/FORMS.md](references/FORMS.md). Compute the weekday from the Gregorian calendar for that month and year, including leap days.
 
@@ -47,6 +47,7 @@ python3 .agents/skills/anki-month-dates/scripts/generate_month_dates.py "Decembe
    - leap years include 29 February
    - Arabic text matches [references/FORMS.md](references/FORMS.md)
    - English text uses ordinals such as `1st`, `2nd`, `3rd`, `4th`
+   - English text ends with `(Levantine)`
    - `Arabic audio` and `Notes` are empty
    - the file includes `#tags:Dates`
 4. Tell the user the output path and that the file is ready to import into Anki.

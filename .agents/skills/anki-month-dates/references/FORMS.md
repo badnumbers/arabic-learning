@@ -1,6 +1,6 @@
 # Date forms
 
-Use these forms exactly. Arabic text is fully vocalised, without case endings. Arabic numerals are Eastern Arabic digits. English dates use British order and ordinal day numbers. The year is omitted from both languages.
+Use these forms exactly. Arabic text is fully vocalised, without case endings. Arabic numerals are Eastern Arabic digits. English dates use British order and ordinal day numbers, followed by `(Levantine)`. The year is omitted from both languages.
 
 ## Weekdays
 
@@ -49,12 +49,12 @@ Use these forms exactly. Arabic text is fully vocalised, without case endings. A
 ## Patterns
 
 - Arabic: `{weekday} {eastern_day} {month}`
-- English: `{weekday}, {ordinal_day} {month}`
+- English: `{weekday}, {ordinal_day} {month} (Levantine)`
 
 Example for 4 November 2026:
 
 - Arabic: `الأَرْبِعَاء ٤ تِشْرِين الثَّانِي`
-- English: `Wednesday, 4th November`
+- English: `Wednesday, 4th November (Levantine)`
 
 ## English ordinals
 

@@ -97,7 +97,7 @@ def format_arabic(day: date) -> str:
 def format_english(day: date) -> str:
     weekday = WEEKDAYS_EN[day.weekday()]
     month = MONTHS_EN[day.month - 1]
-    return f"{weekday}, {english_ordinal(day.day)} {month}"
+    return f"{weekday}, {english_ordinal(day.day)} {month} (Levantine)"
 
 
 def default_output_path(year: int, month: int) -> Path:
